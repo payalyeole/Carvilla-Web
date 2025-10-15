@@ -1,0 +1,335 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+* h1{
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+header {
+    height: 920px;
+    background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url(assest/images/welcome-hero/welcome-banner.jpg);
+    background-size: cover;
+    background-position: center;
+}
+
+.content {
+    color: white;
+    display: flex;
+    padding-top: 40px;
+    background-color: rgba(0, 0, 0, 0.324) ;
+}
+
+.content h1 {
+    float: left;
+    padding: 0 40px;
+    
+}
+
+.content ul {
+    margin-left: 500px;
+    position: fixed;
+    /* background-color: rgba(0, 0, 0, 0.324) ; */
+
+}
+
+.content li {
+    display: inline;
+    margin-right: 40px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: bold;
+}
+
+
+.content li a:hover {
+    color: blue;
+}
+
+.content li a{
+    text-decoration: none;
+    color: white;
+    font-size: 1.1rem;
+    padding: 3px 15px 3px 15px;   
+}
+
+.main-text {
+    color: white;
+    text-align: center;
+    margin-top: 15%;
+}
+
+.main-text h1 {
+    font-size: 40px;
+    font-weight: bold;
+    margin-bottom: 40px;
+}
+
+.main-text p {
+    font-size: 20px;
+    width: 56%;
+    margin: auto;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.main-text  button {
+    padding: 20px 60px;
+    margin: 50px;
+    font-size: 20px;
+    background-color: rgb(45, 45, 182);
+    color: white;
+    border-radius: 10px;
+    cursor: pointer;
+}
+
+.main-text button:hover {
+    background-color: blue;
+}
+
+.search-form {
+    margin: auto;
+    margin-top: -100px;
+    width: 80%;
+    height: 300px;
+    border: 2px solid black;
+    background-color: aliceblue;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.form-row {
+    display: flex;
+    justify-content: space-between;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    width: 30%;
+}
+
+label {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-size: 16px;
+    margin-bottom: 10px;
+}
+
+select {
+    padding: 10px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-size: 16px;
+}
+
+.service{
+    width: 100%;
+    display: flex;
+    margin-top: 60px;
+    justify-content: center;
+}
+
+.service-item{
+    border: 2px solid rgb(239, 234, 234);
+    height: 330px;
+    width: 280px;
+    margin-right: 40px;
+    text-align: center;
+    padding: 40px;
+    font-size: 14px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+
+}
+
+.service-item p{
+    margin-top: 20px;
+}
+
+
+.service-item i{
+    margin: 40px;
+}
+
+
+.service-item:hover{
+    background-color: blue;
+    color: white;
+}
+
+.serBt{
+    padding: 20px 60px;
+    margin: 50px;
+    font-size: 20px;
+    background-color: rgb(45, 45, 182);
+    color: white;
+    border-radius: 10px;
+    cursor: pointer;
+    position: relative;
+    justify-content: center;
+}
+
+.section{
+    height: 600px;
+    width: auto;
+}
+
+#new-cars h1 {
+    text-align: center;
+    font-size: 50px;
+}
+#new-cars h5{
+    text-align: center;
+    font-size: 20px;
+    color: rgba(18, 17, 17, 0.674);
+}
+#new-cars img{
+    float: left;
+    /* margin-left: 70px;
+    margin-top: 70px; */
+    /* margin: 70px;
+    margin-right: 10px; */
+}
+
+.new-cars-item{
+    text-align: justify;
+}
+.new-cars-item h2{
+    text-align: center;
+    font-size: 30px;
+}
+
+.new-cars-item p{
+    text-align: justify;
+    /* margin: 40px; */
+    margin-right: 130px;
+    width: 450px;
+    float: right;
+    color: rgba(6, 5, 5, 0.79);
+    font-size: 20px;
+}
+
+.new-cars-item button{
+    padding: 20px 60px;
+    margin-left: 280px;
+    margin-top: 50px;
+    font-size: 20px;
+    background-color: rgb(45, 45, 182);
+    color: white;
+    border-radius: 10px;
+    cursor: pointer;
+}
+
+.featured-cars{
+    display: flex;
+    justify-content: space-around;
+
+}
+.featured-cars div{
+    border: 1px solid rgba(0, 0, 0, 0.315);
+    width: 270px;;
+    height: 300px;
+    margin: 20px;
+    padding: 10px;
+}
+
+.featured-cars div img{
+    margin: 20px;
+}
+
+.featured-cars div img p{
+    border: 2px solid black;
+    width: 50px;
+    height: 30px;
+}
+
+#featured-cars  h1{
+    text-align: center;
+    font-size: 40px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+
+.clients-area{
+    width: 350px;
+    height: 400px;
+    border: 2px solid rgba(0, 0, 0, 0.212);
+    margin: 30px;
+    color: rgba(0, 0, 0, 0.559);    
+}
+
+.clients-area:hover{
+    background-color: rgba(0, 0, 255, 0.596);
+    color: white;
+    border: 2px solid blue;
+
+}
+
+.clients-area img{
+    margin-left: 38%;
+    margin-top: 40px;
+    height: 80px;
+}
+
+.clients-area p{
+    margin: 30px;
+    text-align: justify;
+    font-size: 20px;
+    line-height: 35px;
+}
+
+.clients-area h4{
+    font-family:Arial, Helvetica, sans-serif;
+    text-align: center;
+}
+#clients h1{
+    text-align: center;
+    font-size: 40px;
+}
+
+.clients-box{
+    display: flex;
+    margin: 130px;
+    margin-left: 150px;
+}
+#brand{
+    margin: 40px;
+    padding: 50px;
+    justify-content: space-between;
+}
+
+#brand img{
+    margin-left: 80px;
+}
+
+.footer-section{
+    height: 450px;
+    background-color: #2a2d54;
+    color: white;
+}
+
+.contact{
+    display: flex;
+    padding: 40px;
+    line-height: 30px;
+}
+.contact div{
+    width: 250px;
+    padding: 20px;
+}
+.contact a{
+    text-decoration: none;
+    color: white;
+    line-height: 40px;
+}
+
+.last-footer{
+    padding:20px ;
+}
+.last-footer a{
+    text-decoration: none;
+    color: white;
+}
+
+.social-icon{
+    float: right;
+    font-size: 20px;
+}
